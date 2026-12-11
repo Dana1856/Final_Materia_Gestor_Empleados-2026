@@ -1,0 +1,5 @@
+BRANCH|1|Sucursal Central|Av. Colon 1500
+EMPLOYEE|MANAGER|1|Roberto Gomez|2231234567|abc@gmail.com|Ventas|2000.000000|Siga trabajando por el bono anual
+EMPLOYEE|SUPERVISOR|2|Marta Mic|2231234567|AAA@gmail.com|Ventas|1500.000000|Entregue el informe de ventas del mes el martes.
+EMPLOYEE|SALESPERSON|3|Camila MM|2231234567|BBB@gmail.com|Ventas|1250.000000|SIN_NOTIFICACIONES
+BRANCH|2|Sucursal Secundaria 1|Av. Luro 1500
